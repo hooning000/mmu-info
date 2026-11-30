@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-11-29T23:53:57.315Z",
+  "updatedAt": "2026-11-30T07:33:43.853Z",
   "items": [
+    {
+      "title": "[학생상담센터] 2026학년도 성장수기 공모전 접수 기간 연장 안내",
+      "date": "2026-11-30",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90355",
+      "pinned": true,
+      "hasFile": true
+    },
     {
       "title": "2026학년도 동계방학 국외어학연수 면접대상자 발표",
       "date": "2026-11-27",
@@ -49,6 +56,13 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/88071",
       "pinned": true,
       "hasFile": false
+    },
+    {
+      "title": "[국립대학육성사업] 2026 도서관 추천도서 공모전 투표참여 안내",
+      "date": "2026-11-30",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90352",
+      "pinned": false,
+      "hasFile": true
     },
     {
       "title": "[해운항만물류 인력양성사업단] 여수광양항만공사 2026학년도 동계방학 인턴 모집",
@@ -392,13 +406,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90020",
       "pinned": false,
       "hasFile": true
-    },
-    {
-      "title": "[앵커사업] 썸썸 콘 프로젝트 in 진주 참가자 모집",
-      "date": "2026-10-30",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90010",
-      "pinned": false,
-      "hasFile": false
     }
   ]
 }
