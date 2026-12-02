@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:27:29.322Z",
+  "updatedAt": "2026-12-02T15:00:20.452Z",
   "items": [
     {
       "title": "[학생상담센터] 2026학년도 성장수기 공모전 접수 기간 연장 안내",
@@ -9,37 +9,9 @@
       "hasFile": true
     },
     {
-      "title": "2026학년도 동계방학 국외어학연수 면접대상자 발표",
-      "date": "2026-11-27",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90344",
-      "pinned": true,
-      "hasFile": true
-    },
-    {
-      "title": "신규 대학 홈페이지 임시 오픈 안내",
-      "date": "2026-11-27",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90335",
-      "pinned": true,
-      "hasFile": false
-    },
-    {
       "title": "2026학년도 동계방학 중 공대생활관 이용자 모집 안내",
       "date": "2026-11-25",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90314",
-      "pinned": true,
-      "hasFile": true
-    },
-    {
-      "title": "[GPS교육혁신본부] 2026학년도 2학기 학습법 특강 4차 - 시험 전략 특강 (AI 시대, 시험 준비의 패러다임을 바꾸다)",
-      "date": "2026-11-23",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90278",
-      "pinned": true,
-      "hasFile": false
-    },
-    {
-      "title": "[국립대학육성사업] 제7회 국립대학육성사업 영상 콘텐츠 공모전 개최 안내",
-      "date": "2026-11-13",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90170",
       "pinned": true,
       "hasFile": true
     },
@@ -77,6 +49,20 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90347",
       "pinned": false,
       "hasFile": true
+    },
+    {
+      "title": "2026학년도 동계방학 국외어학연수 면접대상자 발표",
+      "date": "2026-11-27",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90344",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
+      "title": "신규 대학 홈페이지 임시 오픈 안내",
+      "date": "2026-11-27",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90335",
+      "pinned": false,
+      "hasFile": false
     },
     {
       "title": "[중요][한국해양수산연수원] 2026년도 임시 제30회 해기사(G.O.C 면접) 시험 시행 안내",
@@ -117,6 +103,13 @@
       "title": "[졸업생 대상] 2026학년도 국립목포해양대학교 교육수요자 만족도 조사 안내",
       "date": "2026-11-24",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90281",
+      "pinned": false,
+      "hasFile": false
+    },
+    {
+      "title": "[GPS교육혁신본부] 2026학년도 2학기 학습법 특강 4차 - 시험 전략 특강 (AI 시대, 시험 준비의 패러다임을 바꾸다)",
+      "date": "2026-11-23",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90278",
       "pinned": false,
       "hasFile": false
     },
@@ -194,6 +187,13 @@
       "title": "2026학년도 동계방학 국외어학연수 선발 안내",
       "date": "2026-11-13",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90183",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
+      "title": "[국립대학육성사업] 제7회 국립대학육성사업 영상 콘텐츠 공모전 개최 안내",
+      "date": "2026-11-13",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90170",
       "pinned": false,
       "hasFile": true
     },
@@ -376,34 +376,6 @@
       "title": "[서해지방해양경찰청] 취업박람회 부스 운영 안내 (11/12 하루 운영)",
       "date": "2026-11-02",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90031",
-      "pinned": false,
-      "hasFile": false
-    },
-    {
-      "title": "[GPS교육혁신본부] 2026 전남 광주 U-토론 페스티벌 청중평가단 모집 안내",
-      "date": "2026-11-02",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90028",
-      "pinned": false,
-      "hasFile": true
-    },
-    {
-      "title": "[국립대학육성사업] 2026 가을 문학기행 참여자 모집",
-      "date": "2026-11-02",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90027",
-      "pinned": false,
-      "hasFile": true
-    },
-    {
-      "title": "[GPS교육혁신본부] 2026학년도 2학기 학습법 대면 특강 2차 - 대학생들을 위한 금융 경제 이야기",
-      "date": "2026-11-02",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90022",
-      "pinned": false,
-      "hasFile": true
-    },
-    {
-      "title": "[2026취업박람회] 진행도우미 선발 안내[접수: 11/3(화), 3지망까지 선택]",
-      "date": "2026-11-02",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90021",
       "pinned": false,
       "hasFile": false
     }
