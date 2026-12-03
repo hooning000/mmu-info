@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:00:20.452Z",
+  "updatedAt": "2026-12-03T19:26:13.740Z",
   "items": [
     {
       "title": "[학생상담센터] 2026학년도 성장수기 공모전 접수 기간 연장 안내",
@@ -14,13 +14,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90314",
       "pinned": true,
       "hasFile": true
-    },
-    {
-      "title": "[GPS교육혁신본부] 영상 편집 프로그램(곰믹스 비즈니스) 라이선스 대여 안내",
-      "date": "2026-11-09",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90261",
-      "pinned": true,
-      "hasFile": false
     },
     {
       "title": "[학생상담센터] ♥ 나를 알아가는 시간 ♥ 개인상담과 심리검사 신청 안내",
@@ -254,6 +247,13 @@
       "hasFile": true
     },
     {
+      "title": "[GPS교육혁신본부] 영상 편집 프로그램(곰믹스 비즈니스) 라이선스 대여 안내",
+      "date": "2026-11-09",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90261",
+      "pinned": false,
+      "hasFile": false
+    },
+    {
       "title": "대학생 글쓰기 대회 <필전 2026 - 조선백일장> 알림",
       "date": "2026-11-09",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90128",
@@ -371,13 +371,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90047",
       "pinned": false,
       "hasFile": true
-    },
-    {
-      "title": "[서해지방해양경찰청] 취업박람회 부스 운영 안내 (11/12 하루 운영)",
-      "date": "2026-11-02",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90031",
-      "pinned": false,
-      "hasFile": false
     }
   ]
 }
