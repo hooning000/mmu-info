@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:36:34.946Z",
+  "updatedAt": "2026-12-09T20:25:03.382Z",
   "items": [
     {
       "title": "[5극3특공유대학사업단]국립목포해양대학교 공동연구과제 수요제안서 접수안내",
@@ -44,10 +44,17 @@
       "hasFile": true
     },
     {
-      "title": "[학생상담센터] ♥ 나를 알아가는 시간 ♥ 개인상담과 심리검사 신청 안내",
-      "date": "2026-09-03",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/88071",
-      "pinned": true,
+      "title": "[윌헴슨쉽매니지먼트] Maritime Graduate Programme 안내(12/1~12/18)",
+      "date": "2026-12-09",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90451",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
+      "title": "[제56대 중앙선거관리위원회] 2027학년도 총학생회 및 단과대학 학생회 회장단 선거 통합 투표 안내",
+      "date": "2026-12-08",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90450",
+      "pinned": false,
       "hasFile": false
     },
     {
@@ -383,20 +390,6 @@
       "title": "창업아이디어 경진대회 및 창업역량강화 캠프 참여자 모집",
       "date": "2026-11-04",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90065",
-      "pinned": false,
-      "hasFile": false
-    },
-    {
-      "title": "[2026 취업박람회] 진행도우미 선발 명단 안내 (선발자 문자 발송 완료)",
-      "date": "2026-11-04",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90064",
-      "pinned": false,
-      "hasFile": false
-    },
-    {
-      "title": "[국립대학육성사업] 명사 초청 북 토크 강연",
-      "date": "2026-11-04",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90049",
       "pinned": false,
       "hasFile": false
     }
