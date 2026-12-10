@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-09T20:25:03.382Z",
+  "updatedAt": "2026-12-10T09:18:35.925Z",
   "items": [
+    {
+      "title": "학내 우체국 택배 발송시 유의사항 안내",
+      "date": "2026-12-10",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90462",
+      "pinned": true,
+      "hasFile": false
+    },
     {
       "title": "[5극3특공유대학사업단]국립목포해양대학교 공동연구과제 수요제안서 접수안내",
       "date": "2026-12-08",
@@ -42,6 +49,13 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90314",
       "pinned": true,
       "hasFile": true
+    },
+    {
+      "title": "의약품안전지킴이를 모집합니다",
+      "date": "2026-12-10",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90459",
+      "pinned": false,
+      "hasFile": false
     },
     {
       "title": "[윌헴슨쉽매니지먼트] Maritime Graduate Programme 안내(12/1~12/18)",
@@ -383,13 +397,6 @@
       "title": "[해운항만물류인력양성사업단] 훼어쉬핑 2026학년도 동계방학 인턴 선정결과",
       "date": "2026-11-04",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90070",
-      "pinned": false,
-      "hasFile": false
-    },
-    {
-      "title": "창업아이디어 경진대회 및 창업역량강화 캠프 참여자 모집",
-      "date": "2026-11-04",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90065",
       "pinned": false,
       "hasFile": false
     }
