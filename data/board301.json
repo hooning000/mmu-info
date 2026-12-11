@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:18:35.925Z",
+  "updatedAt": "2026-12-11T05:39:34.440Z",
   "items": [
     {
       "title": "학내 우체국 택배 발송시 유의사항 안내",
@@ -30,13 +30,6 @@
       "hasFile": true
     },
     {
-      "title": "[앵커사업단] 2026학년도 동계방학 WAVE인턴십 프로그램 모집",
-      "date": "2026-12-05",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90413",
-      "pinned": true,
-      "hasFile": false
-    },
-    {
       "title": "2026학년도 동계방학 국외어학연수 최종 선발 명단 안내",
       "date": "2026-12-04",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90410",
@@ -58,7 +51,7 @@
       "hasFile": false
     },
     {
-      "title": "[윌헴슨쉽매니지먼트] Maritime Graduate Programme 안내(12/1~12/18)",
+      "title": "[윌헴슨쉽매니지먼트] Maritime Graduate Programme 지원자 모집 안내(12/1~12/18, 신청링크 다시 첨부)",
       "date": "2026-12-09",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90451",
       "pinned": false,
@@ -77,6 +70,13 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90437",
       "pinned": false,
       "hasFile": true
+    },
+    {
+      "title": "[앵커사업단] 2026학년도 동계방학 WAVE인턴십 프로그램 모집",
+      "date": "2026-12-05",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90413",
+      "pinned": false,
+      "hasFile": false
     },
     {
       "title": "2027년 한국장학재단 창업기숙사 입주생 모집",
@@ -392,13 +392,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90078",
       "pinned": false,
       "hasFile": true
-    },
-    {
-      "title": "[해운항만물류인력양성사업단] 훼어쉬핑 2026학년도 동계방학 인턴 선정결과",
-      "date": "2026-11-04",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90070",
-      "pinned": false,
-      "hasFile": false
     }
   ]
 }
