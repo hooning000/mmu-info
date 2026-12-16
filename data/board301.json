@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:55:47.539Z",
+  "updatedAt": "2026-12-16T05:50:33.840Z",
   "items": [
     {
       "title": "[GPS교육혁신본부] 2026학년도 바이브코딩 경진대회 심사 결과 및 수상자 발표",
@@ -42,6 +42,13 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90429",
       "pinned": true,
       "hasFile": true
+    },
+    {
+      "title": "2026년 연구실 안전관리위원회 회의 결과 알림",
+      "date": "2026-12-16",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90517",
+      "pinned": false,
+      "hasFile": false
     },
     {
       "title": "[기획조정처] 제8회 MMU Story 사진 공모전 입상작 발표",
@@ -385,13 +392,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90110",
       "pinned": false,
       "hasFile": false
-    },
-    {
-      "title": "[GPS교육혁신본부] 2026학년도 바이브코딩 심화 특강 및 경진대회 참여자 모집 안내(수정)",
-      "date": "2026-11-09",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/89989",
-      "pinned": false,
-      "hasFile": true
     }
   ]
 }
