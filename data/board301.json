@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T00:20:47.392Z",
+  "updatedAt": "2026-12-18T09:20:53.862Z",
   "items": [
     {
-      "title": "[GPS교육혁신본부] 2026학년도 바이브코딩 경진대회 심사 결과 및 수상자 발표",
-      "date": "2026-12-11",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90473",
+      "title": "(병무청) 2027년도 병역판정검사 일자 및 장소 본인선택 신청 관련 안내",
+      "date": "2026-12-18",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90545",
       "pinned": true,
       "hasFile": true
     },
@@ -21,20 +21,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/88071",
       "pinned": true,
       "hasFile": false
-    },
-    {
-      "title": "[5극3특공유대학사업단]국립목포해양대학교 공동연구과제 수요제안서 접수안내",
-      "date": "2026-12-08",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90441",
-      "pinned": true,
-      "hasFile": true
-    },
-    {
-      "title": "[GPS교육혁신본부] 2026-2 기초역량 증진 프로그램 우수 참여자 선정 및 시상 안내",
-      "date": "2026-12-08",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90436",
-      "pinned": true,
-      "hasFile": true
     },
     {
       "title": "[국립대학육성사업] 제2회 Merry MMU 사진공모전 개최 안내(재학생, 교직원, 지역민 대상)",
@@ -79,6 +65,13 @@
       "hasFile": false
     },
     {
+      "title": "[GPS교육혁신본부] 2026학년도 바이브코딩 경진대회 심사 결과 및 수상자 발표",
+      "date": "2026-12-11",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90473",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
       "title": "의약품안전지킴이를 모집합니다",
       "date": "2026-12-10",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90459",
@@ -100,9 +93,23 @@
       "hasFile": false
     },
     {
+      "title": "[5극3특공유대학사업단]국립목포해양대학교 공동연구과제 수요제안서 접수안내",
+      "date": "2026-12-08",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90441",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
       "title": "[국립대학육성사업] 2026 도서관 추천도서 공모전 우수작 발표",
       "date": "2026-12-08",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90437",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
+      "title": "[GPS교육혁신본부] 2026-2 기초역량 증진 프로그램 우수 참여자 선정 및 시상 안내",
+      "date": "2026-12-08",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90436",
       "pinned": false,
       "hasFile": true
     },
@@ -369,27 +376,6 @@
       "title": "대학생 글쓰기 대회 <필전 2026 - 조선백일장> 알림",
       "date": "2026-11-09",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90128",
-      "pinned": false,
-      "hasFile": false
-    },
-    {
-      "title": "(광주전남공동교육혁신센터) 2026 대학연합 축제 '오지다' 참여자 모집",
-      "date": "2026-11-09",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90127",
-      "pinned": false,
-      "hasFile": false
-    },
-    {
-      "title": "[GPS교육혁신본부] 2026학년도 우리가 만들고, 우리가 뽑는 최고의 수업 공모전 개최",
-      "date": "2026-11-09",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90113",
-      "pinned": false,
-      "hasFile": false
-    },
-    {
-      "title": "[교수학습지원센터] 2026년 제2회 찾아가는 교수법 안내",
-      "date": "2026-11-09",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90110",
       "pinned": false,
       "hasFile": false
     }
