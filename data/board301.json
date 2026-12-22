@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-21T22:27:10.927Z",
+  "updatedAt": "2026-12-22T06:15:11.330Z",
   "items": [
+    {
+      "title": "[앵커사업단] 동계방학 인턴십 프로그램 참여자 모집",
+      "date": "2026-12-22",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90560",
+      "pinned": true,
+      "hasFile": true
+    },
     {
       "title": "[5극3특공유대학사업단]국립목포해양대학교 공동연구과제 과제 공모안내",
       "date": "2026-12-21",
@@ -48,6 +55,13 @@
       "date": "2026-12-07",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90429",
       "pinned": true,
+      "hasFile": true
+    },
+    {
+      "title": "[GPS교육혁신본부] 2026학년도 우리가 만들고, 우리가 뽑는 최고의 수업 공모전 온라인 학생 투표 안내",
+      "date": "2026-12-22",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90563",
+      "pinned": false,
       "hasFile": true
     },
     {
@@ -392,13 +406,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90133",
       "pinned": false,
       "hasFile": true
-    },
-    {
-      "title": "[GPS교육혁신본부] 영상 편집 프로그램(곰믹스 비즈니스) 라이선스 대여 안내",
-      "date": "2026-11-09",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90261",
-      "pinned": false,
-      "hasFile": false
     }
   ]
 }
