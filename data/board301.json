@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:05:16.004Z",
+  "updatedAt": "2026-12-25T18:35:01.340Z",
   "items": [
     {
       "title": "신규 홈페이지 정식 오픈을 위한 서비스 일시 중단 안내",
@@ -70,13 +70,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90462",
       "pinned": true,
       "hasFile": false
-    },
-    {
-      "title": "[국립대학육성사업] 제2회 Merry MMU 사진공모전 개최 안내(재학생, 교직원, 지역민 대상)",
-      "date": "2026-12-07",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90429",
-      "pinned": true,
-      "hasFile": true
     },
     {
       "title": "2027학년도 1학기 실습선 승선실습대상자 소집 안내",
@@ -187,6 +180,13 @@
       "title": "[GPS교육혁신본부] 2026-2 기초역량 증진 프로그램 우수 참여자 선정 및 시상 안내",
       "date": "2026-12-08",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90436",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
+      "title": "[국립대학육성사업] 제2회 Merry MMU 사진공모전 개최 안내(재학생, 교직원, 지역민 대상)",
+      "date": "2026-12-07",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90429",
       "pinned": false,
       "hasFile": true
     },
@@ -418,13 +418,6 @@
       "title": "[GPS교육혁신본부] 2026학년도 학습진단과 코칭 U&I 학습 진로 종합 검사 프로그램",
       "date": "2026-11-10",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90143",
-      "pinned": false,
-      "hasFile": true
-    },
-    {
-      "title": "[국립대학육성사업] 클라우드형 비교과 컨소시엄-「한 장으로 제안하는 비교과 아이디어 공모전」참여 및 제출 메일주소 변경 안내",
-      "date": "2026-11-10",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90138",
       "pinned": false,
       "hasFile": true
     }
