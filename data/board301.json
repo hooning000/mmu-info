@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:36:41.042Z",
+  "updatedAt": "2026-12-27T12:56:12.390Z",
   "items": [
     {
       "title": "신규 홈페이지 정식 오픈을 위한 서비스 일시 중단 안내",
@@ -51,13 +51,6 @@
       "hasFile": true
     },
     {
-      "title": "(광주전남공동교육혁신센터) 제5차 퍼스널 브랜딩 특강 참여자 모집 안내",
-      "date": "2026-12-18",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90546",
-      "pinned": true,
-      "hasFile": true
-    },
-    {
       "title": "(병무청) 2027년도 병역판정검사 일자 및 장소 본인선택 신청 관련 안내",
       "date": "2026-12-18",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90545",
@@ -89,6 +82,13 @@
       "title": "2027년 제16회 일반인 심폐소생술 경연대회 참가팀 모집 알림(협조)",
       "date": "2026-12-21",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90557",
+      "pinned": false,
+      "hasFile": true
+    },
+    {
+      "title": "(광주전남공동교육혁신센터) 제5차 퍼스널 브랜딩 특강 참여자 모집 안내",
+      "date": "2026-12-18",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90546",
       "pinned": false,
       "hasFile": true
     },
@@ -413,13 +413,6 @@
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90146",
       "pinned": false,
       "hasFile": false
-    },
-    {
-      "title": "[GPS교육혁신본부] 2026학년도 학습진단과 코칭 U&I 학습 진로 종합 검사 프로그램",
-      "date": "2026-11-10",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90143",
-      "pinned": false,
-      "hasFile": true
     }
   ]
 }
