@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-30T05:48:06.594Z",
+  "updatedAt": "2026-12-30T13:56:46.242Z",
   "items": [
-    {
-      "title": "[앵커사업단] 커리어 앵커 취업캠프 참가자 모집",
-      "date": "2026-12-30",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90645",
-      "pinned": true,
-      "hasFile": false
-    },
     {
       "title": "기침 뚝! 콧물 쏙! 감기 예방법",
       "date": "2026-12-30",
@@ -33,7 +26,7 @@
       "title": "신규 홈페이지 정식 오픈을 위한 서비스 일시 중단 안내",
       "date": "2026-12-24",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90611",
-      "pinned": true,
+      "pinned": false,
       "hasFile": false
     },
     {
@@ -75,6 +68,13 @@
       "title": "학내 우체국 택배 발송시 유의사항 안내",
       "date": "2026-12-10",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/90462",
+      "pinned": true,
+      "hasFile": false
+    },
+    {
+      "title": "[앵커사업단] 커리어 앵커 취업캠프 참가자 모집",
+      "date": "2026-12-30",
+      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90645",
       "pinned": true,
       "hasFile": false
     },
@@ -418,13 +418,6 @@
       "title": "[기획조정처] 제8회 MMU Story 사진 공모전 안내",
       "date": "2026-11-13",
       "url": "https://www.mmu.ac.kr/main/board/301/1/read/89916",
-      "pinned": false,
-      "hasFile": true
-    },
-    {
-      "title": "[앵커사업단] 목포 마을호텔 원도심 탐방 리빙랩 참가자 모집",
-      "date": "2026-11-11",
-      "url": "https://www.mmu.ac.kr/main/board/301/1/read/90157",
       "pinned": false,
       "hasFile": true
     }
